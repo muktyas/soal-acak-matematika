@@ -1,0 +1,13 @@
+Bismillahirrahmanirrahim.
+requirements:
+tambahkan paket aruco dan numpy dengan ini:
+```uv add opencv-contrib-python numpy```
+
+pertama kalibrasi dulu webcam nya dengan mengeprint papan_catur.png (bisa dibuat dengan papan_catur.py atau langsung dari file png nya)
+jalankan kalibrasi.py. akan didapatkan file kamera.npz yang sesuai dengan webcamnya.
+Prosesnya seperti ini:
+tekan spasi berkali-kali sebanyak 15 kali sambil mengganti posisi kertasnya agar kalibrasinya maksimal.
+
+Di bagian omr, akan ada tampilan sebelah kiri sebagai tampilan kamera, 
+sebelah kanan adalah tampilan setelah ditegakkan.
+Simpan dengan tombol "s". kode_siswa.csv akan terupdate.
